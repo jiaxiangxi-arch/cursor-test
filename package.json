@@ -1,0 +1,17 @@
+{
+  "name": "cursor-test",
+  "version": "1.0.0",
+  "description": "Cursor test application",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js",
+    "lint": "eslint src/",
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}
